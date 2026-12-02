@@ -1,0 +1,4 @@
+# dsh-secret-shield bundle patch: one host row.
+- insert:
+    - id: secret-shield
+      name: dsh-secret-shield

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Secret Shield",
+    "description": "Masks API keys, tokens, private keys, webhook secrets and passwords in tool output before the model sees them, and refuses to write the placeholders back into files or commands."
+  }
+}

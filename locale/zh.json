@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "密钥不出门",
+    "description": "Agent 读到的 API Key、令牌、私钥、webhook 密钥和密码，在发给模型之前先遮住；Agent 想把遮蔽后的占位符写进文件或命令时拦下来。"
+  }
+}

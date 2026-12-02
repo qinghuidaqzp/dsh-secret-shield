@@ -1,0 +1,28 @@
+{
+  "name": "dsh-secret-shield",
+  "version": "0.1.0",
+  "description": "Masks API keys, tokens, private keys, webhook secrets and passwords in DeepSeek Harness tool output before the model sees it, and refuses to write the placeholders back into files or commands.",
+  "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "secrets", "redaction", "privacy", "security", "api-key"],
+  "license": "MIT",
+  "author": "qinghuidaqzp",
+  "repository": { "type": "git", "url": "git+https://github.com/qinghuidaqzp/dsh-secret-shield.git" },
+  "homepage": "https://github.com/qinghuidaqzp/dsh-secret-shield#readme",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": ["index.js", "lib", "locale", "icon.svg", "cordis.patch.yml", "README.md", "README.en.md", "LICENSE"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" }
+  },
+  "engines": { "node": ">=22.12.0", "dsh": ">=0.2.0-0 <0.3.0" },
+  "scripts": { "test": "node --test test/*.test.js" },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.1.0",
+    "@deepseek-ai/schemastery": "^3.19.0"
+  }
+}
